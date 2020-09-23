@@ -8,5 +8,5 @@ Welcome to the happened wiki!
     * [See also](https://arthistoricum.net/en/netwerke/akbf/)
 * [Iconclass Browser with iconographic notations used by Fototeca](http://www.iconclass.org)
 * [Advance Publishing System, data base editor used at Fototeca](https://www.aps-info.de/)
-* [Brief data documentation (open access) by C. Glorius][https://github.com/hertzphoto/RomaFototeca]
+* [Brief data documentation (open access) by C. Glorius](https://github.com/hertzphoto/RomaFototeca/)
 * Keywords: MIDAS, XML, JSON, OAI-PMH, CIDOC/CRM
