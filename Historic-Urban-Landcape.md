@@ -30,8 +30,17 @@ Santander, Garai-Olaun & Fuente Arana, 2018
 * In 2013, the City Prosperity Index of UN-Habitat becomes the benchmark with goals to created instruments where information is adapted and establish global analogies by fostering knowledge transfer and mutual learning.
 * According to the authors, ICC (ICCROM??) objectives results in tow lines of unrelated information: common and superfluous data and site-specific data that does not allow comparisons between sites.
 * There are not standardised system of indicators specifically adapted to the sustainability of historic cities
-* Citizens’ participation in cultural heritage and urban conservation range from no participation 
+* Citizens’ participation in cultural heritage and urban conservation range from no participation to symbolic participation, but does not include “citizen power” (citizen control, delegate power, association) (see fig). 
 
+Gizarly, Hobart & Teller, 2018
+* HUL discussion is heavily focused on values
+* the operationalisation of a value-based approach is still lacking
+* operationalisation not fully contextualised in relation to local heritage discourses and the dynamics of heritage governance
+* Most applications of HUL are in “non-western” cities
+* Question on the accountability of value-based approach in contexts dominated by group with more political power
+* transition from International guidelines to contextualised local endeavours and policies remains a challenge to be solved
+* “HUL provides a toolkit for the implementation of an integrated value-based landscape approach for the management of cultural heritage”
+* “HUL is not a new heritage category, but an approach to managing thoughtful change”
 
 
 # References
@@ -41,6 +50,9 @@ Santander, Garai-Olaun & Fuente Arana, 2018
 
 [Rodwell, Denis. “The Historic Urban Landscape and the Geography of Urban Heritage”. In *The Historic Environment: Policy & Practice. Vol. 9, 3-4. 2019. Online](https://doi.org/10.1080/17567505.2018.1517140)
 
+[Azpeitia Santander, Arturo, Azkarate Gorai-Olaun, Augustin, & Fuente Arana, Andre de la. “Historic Urban Landscapes: A Review on Trends and Methodologies in the Urban Context of the 21st Century”. In *Sustainability*. 2018. Online.]()
+
+[Ginzarly, Manal, Houbart, Claudine, & Teller, Jacques. “The Historic Urban Landscape Approach to Urban Management: A Systematic Review”. In *International Journal of Heritage Studies*. Vol 25, 10. 2019. Online](https://doi.org/10.1080/13527258.2018.1552615)
 
 # Notes
 The [“The Topography and Urban History of Rome in Antiquity and the Middle Ages”](http://courses.cornell.edu/preview_course_nopop.php?catoid=31&coid=489379) was a course taught by [Jan Gadeyne](https://rome.temple.edu/team_mf/jan-gadeyne/) at Cornell. Dr. Gadeyne “is co-director of the excavation of the Roman villa on the Piano della Civita in Artena”.
