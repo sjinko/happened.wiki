@@ -56,3 +56,6 @@ Gizarly, Hobart & Teller, 2018
 
 # Notes
 The [“The Topography and Urban History of Rome in Antiquity and the Middle Ages”](http://courses.cornell.edu/preview_course_nopop.php?catoid=31&coid=489379) was a course taught by [Jan Gadeyne](https://rome.temple.edu/team_mf/jan-gadeyne/) at Cornell. Dr. Gadeyne “is co-director of the excavation of the Roman villa on the Piano della Civita in Artena”.
+
+
+these are my observations
