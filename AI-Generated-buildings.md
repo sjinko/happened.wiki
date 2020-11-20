@@ -6,5 +6,7 @@ This document list projects and references about the generation of buildings and
 
 * [Oh, Jasmine, 2019. “Yes, AI Will Replace Designers” in *Medium.com*. Online blog post. Last visited: Nov. 11, 2020](https://medium.com/microsoft-design/yes-ai-will-replace-designers-9d90c6e34502)
 * [Philiops, Miklos, 2019. "The Present and Future of AI in Design” in *Toptal.com*. Online blog post. Last visited: Nov. 11, 2020](https://www.toptal.com/designers/product-design/infographic-ai-in-design)
+* [Piet, Nadia, 2020. “Dreaming up imaginary landscapes with Runway ML & StyleGAN” in *Medium.com*. Online blog post. Last visited: Nov. 11, 2020](https://medium.com/aixdesign/dreaming-up-imaginary-landscapes-with-runway-ml-b8eb95df2abe)
+
 
 
